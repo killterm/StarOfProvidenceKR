@@ -1,0 +1,33 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,best:,bestes:,meilleur :,mejor:,melhor:,최고 기록:,ベスト：
+,Microcore.,,,,,,,
+1,,inactive machine,inaktive maschine,machine inactive,máquina inactiva,máquina inativa,멈춘 기계,動いていないマシン
+2,,reward,belohnung,récompense,premio,recompensa,보상,報酬
+3,,reward lv.,belohnung lv.,niv. récompense,nv. de premio,nv. da recompensa,보상 레벨,報酬レベル
+,Midgame save screen.,,,,,,,
+4,,game in progress#continue?,spiel im gang#fortsetzen?,partie en cours##continuer ?,partida en curso#¿continuar?,jogo em andamento#continuar?,게임이 진행 중입니다#계속할까요？,ゲームが進行中です#続けますか？
+5,,yeah,ja,oui,sí,claro,그래,はい
+6,,nah,nein,non,no,nem,아니,いいえ
+,Save discrepancy.,,,,,,,
+7,,save discrepancy detected##which save would#you like to use?,speicherdiskrepanz entdeckt##welches speicher#willst du nutzen?,autre sauvegarde détectée##laquelle veux-tu#utiliser ?,discrepancia de guardado##¿qué partida guardada#quieres usar?,discrepância de salvamento detectada##qual salvamento#você gostaria de usar?,세이브 충돌이 있습니다##어떤 세이브를#사용할까요?,セーブデータの不一致を検出##どちらのセーブデータを使用しますか？
+,Database comm.,,,,,,,
+8,,"greetings, visitor %nr%","gruße, besucher %nr%","bonjour, visiteur %nr%","saludos, visitante %nr%","saudações, visitante %nr%",환영합니다. %nr%번 방문자,お客さん、こんにちは %nr%
+9,,external influence on database coherency has been detected_,externe influenz auf die datenbank wurde erkannt_,influence externe détectée sur la cohérence de la base de donnée_,injerencias en la integridad de la base de datos detectadas_,influência externa na coerência do banco de dados foi detectada_,외부 요인에 의한 데이터베이스 손상이 감지되었습니다._,データベースへの外部からの影響を検出_
+10,,"corruption levels: 94%,#null driver event imminent_","korruption: 94%,#nulltreiberereignis steht unmittelbar bevor_","corruption : 94 %,#événement du pilote de null imminent_","niveles de corrupción: 94%,#evento de controlador null inminente_","nível de corrupção: 94%, #evento de driver de null iminente_",손상률：94%，#널 드라이버 이벤트가 임박합니다._,破損率：94% #ゼロドライバーイベントの発生目前_
+11,,the user has been deemed a void-class threat_,benutzer wurde als leere-klasse bedrohung befunden_,utilisateur identifié comme menace de classe néant_,usuario clasificado como amenaza de clase: vacío_,o usuário foi considerado uma ameaça da classe ‘vazio’_,이 사용자를 공허급 위험요소로 분류합니다._,ユーザーが虚空級の脅威であることが判明した_
+12,,purification in progress..._,säuberung ist im gange..._,purification en cours..._,purga en proceso..._,purificação em andamento..._,정화 프로세스 개시..._,浄化中…_
+13,,thank you for using#the facility database_,vielen dank für die#nutzung der datenbank_,merci d'avoir utilisé#la base de données_,gracias por usar la base de#datos de las instalaciones_,obrigado por usar#o banco de dados da instalação_,본 시설을 이용해 주셔서 감사합니다._,施設のデータベースを利用してくれて#ありがとう_
+14,,see you next time_,auf wiedersehen_,à bientôt_,hasta la próxima_,até a próxima_,안녕히 가세요._,また会おう_
+16,,"greetings, visitor_","gruße, besucher_","bonjour, visiteur_","saludos, visitante_","saudações, visitante_","환영합니다, 방문자_",お客さん、こんにちは_
+,Looping.,,,,,,,
+15,,-loop %loop%-,-schleife %loop%-,-boucle %loop%-,-vuelta %loop%-,-loop %loop%-,-루프%loop%-,-ループ %loop%-
+,Save discrepancy.,,,,,,,
+17,,local save,lokalspeicher,sauv. locale,partida local,salvamento local,로컬 저장소,ローカルにセーブ
+18,,cloud save,cloudspeicher,sauv. du cloud,en la nube,salvamento em nuvem,클라우드 저장소,クラウドにセーブ
+,Hold button confirm.,,,,,,,
+19,,hold confirm,gedrückt halten,maintenir pour confirmer,mantén para 'confirmar',aperte confirmar,확인 버튼 길게 누르기,長押しで確定
+,Saving reports.,,,,,,,
+20,,- save report,- report speichern,- sauvegarder rapport,- guardar informe,- salvar relatório,-기록 저장,-報告をセーブ
+,Tutorial,,,,,,,
+21,,good luck,viel glück,bonne chance,buena suerte,boa sorte,행운을 빌어요,幸運を
+22,,your time is nigh,deine zeit ist gekommen,ton heure approche,se acerca tu hora,sua hora está chegando,때가 되었습니다,時が迫っている

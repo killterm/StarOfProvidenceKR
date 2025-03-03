@@ -1,0 +1,15 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,enemies,feinde ,ennemis,enemigos,inimigos,적,敵
+1,,rooms,räume,salles,salas,salas,방,部屋
+2,,rooms,räume,salles,salas,salas,방,部屋
+3,,score,score,score,puntuación,pontuação,점수,スコア
+4,,time spent,zeit benötigt,temps de jeu,tiempo empleado,tempo gasto,소요 시간,費やした時間
+5,,times hit,treffer genommen,coups reçus,impactos recibidos,vezes que foi atingido,피격 횟수,命中数
+6,,rooms explored,erforschte räume,salles explorées,salas exploradas,salas exploradas,탐험한 방,探索した部屋
+7,,secrets found,geheimräume gefunden,secrets trouvés,secretos hallados,salas secretas encontradas,찾은 비밀,発見した秘密
+8,,new highscore,neuer highscore,nouveau record,nuevo récord,nova pontuação máxima,최고점수 경신,新しいハイスコア
+9,,your score,dein score,ton score,tu puntuación,sua pontuação,당신의 점수,あなたのスコア
+10,,old highscore,alter highscore,ancien record,récord anterior,pontuação máxima anterior,예전 최고점수,以前のハイスコア
+11,,current highscore,momentaner highscore,record actuel,récord actual,pontuação máxima atual,현재 최고점수,現在のハイスコア
+12,,your rank is ,dein rank ist ,ton rang :,rango obtenido:,sua classificação é,당신의 랭크:,あなたのランク：
+13,,seals broken,siegel gebrochen,sceaux brisés,sellos rotos,selos quebrados,파괴한 봉인,破いた封印

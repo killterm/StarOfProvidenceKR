@@ -1,0 +1,43 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,,,,,,,
+1,,set graphical options,grafische optionen,options graphiques,opciones de visualización,ajuste de opções gráficas,화면 효과를 설정,グラフィックオプションを設定
+2,,set audio options,sound optionen,options audio,opciones de sonido,ajuste de opções de áudio,음향 효과를 설정,サウンドオプションを設定
+3,,rebind controls#or set control mode,kontrolloptionen,options de contrôle ,opciones de control ,configurar controles,조작 단축키와#조작 모드를 설정,そうさせってい 
+4,,changes game language,wechselt die sprache,change la langue du jeu,cambia el idioma del juego,altera o idioma do jogo,게임 언어를 변경,言語変更
+5,,change window mode,fenstereinstellung,passe au mode fenêtre,cambia el modo de ventana,altera o modo de janela,화면 모드를 변경,ウィンドウ設定変更
+6,,set window resolution,fensterauflösung,définit la résolution,ajusta la resolución,ajuste de resolução da janela,화면 해상도를 변경,ウィンドウ解像度
+7,,set cursor type,kursorauswahl,définit le curseur,define el tipo de cursor,definição do tipo de cursor,커서 타입을 변경,カーソル選択
+8,,intensity of screen shaking,stärke des rüttelungseffekts,intensité des vibrations#de l'écran,intensidad del temblor#de pantalla,intensidade da vibração da tela,화면 흔들기 격렬도를 설정,画面の揺れの強さ
+9,,tones down#most flashing effects,reduziert die leuchteffekte,atténue les#effets clignotants,suaviza la mayoría#de efectos luminosos,suaviza a maioria#dos efeitos de iluminação,대부분의#발광 효과를 줄임,点滅効果#の明るさを軽減する
+10,,volume of sound effects,lautstärke von soundeffekten,volume des effets sonores,volumen de los efectos,volume dos efeitos sonoros,효과음 크기 설정,効果音の音量
+11,,volume of music,lautstärke der musik,volume de la musique,volumen de la música,volume da música,음악 크기 설정,音楽の音量
+12,,rebind the controls,erlaubt die änderung#der kontrollschema,réaffecter les contrôles ,reasignar controles ,remapear controles ,조작키를 재설정,そうさへんこう 
+13,,removes the cursor#and allows dual-stick aiming,"entfernt den kursor,#erlaubt das kontroller-zielen",supprime le curseur et#permet la visée à deux sticks ,elimina el cursor para#apuntar con las palancas,remove o cursor e permite#mirar com os dois direcionais ,커서를 해제하고#양쪽 아날로그 스틱 조준 활성화,カーソルを削除し、#コントローラでの照準を可能に
+14,,toggles type of#directional sound,stellt den 3d sound ein,alterne le type du#son directionnel,activa o desactiva#el sonido direccional,ajuste do tipo de#som direcional,3D 방향성#음향 효과를 설정,3Dサウンド#を調整
+15,,sets scanline strength,stellt die stärke der#abtastlinien ein,définit l'intensité des#lignes de scan,define la intensidad de#las líneas de exploración,define a força#das linhas de varredura,스캔라인 투명도를 설정,スキャンラインの強さを調整
+16,,smoothes the pixel graphics,glättet die pixelgrafik,adoucit les graphismes#pixelisés,suaviza los gráficos#pixelados,suaviza os gráficos pixelados,픽셀 그래픽을 부드럽게 처리,ピクセルグラフィックを滑らかにする
+17,,resets controls#to default,stellt die ursprüngliche#steuerung wieder da,rétablit les commandes#par défaut,restablece los controles#por defecto,redefine os controles#para o padrão,모든 조작키를#기본 설정으로 초기화,操作設定を#元の状態にリセット
+18,,sets the visibility#of the aim reticle,stellt die sichtbarkeit#der zielrichtung ein,définit la visibilité#du réticule de visée,ajusta la visibilidad#de la retícula,define a visibilidade#do retículo de mira,조준 아이콘의#투명도를 조절,照準方向の#見え方を調整 
+19,,prevents tearing#may cause slowdown,beugt display-risse vor#kann spiel verlangsamen,évite le tearing#peut ralentir le jeu,evita artefactos#puede bajar rendimiento,evita rasgos de tela#pode causar lentidão,화면 갈라짐 방지#게임이 느려질 수 있음,画像が崩れて表示されるのを防ぎます#ゲームのスピードが落ちることがあります
+20,,hold confirm#to erase everything,halten um den#fortschritt zurückzuseten,maintenir confirmer#pour tout effacer,mantén confirmar#para borrar todo,mantenha pressionado confirmar#para apagar tudo,확인 버튼을 길게 눌러#모든 진행도 삭제,長押しで#進行状況をリセット
+21,,sets crt filter,stellt den#crt filter ein,définit le filtre ctr,ajusta el filtro crt,ajuste do filtro crt,CRT 필터 효과 적용,CRTフィルター調整
+22,,toggles the ui flickering,stellt das#ui-flackern ein,définit les#clignotements de l'iu,activa o desactiva el#parpadeo de la iu,ajuste da intermitência#da interface do usuário,UI 깜빡이 효과 설정,UIのちらつきを設定
+23,,show player hitbox,zeigt die hitbox#des spielers,affiche la hitbox,muestra la caja de#colisión del jugador,exibe o hitbox do jogador,플레이어 피격 판정 표시,プレイヤーのヒットボックスを表示
+24,,outlines all walls,wände haben#umrisse,trace les contours#des murs,resalta todos los muros,destaca o contorno de todas as paredes,모든 벽에 외곽선 표시,全ての壁#の輪郭線を表示
+25,,hold confirm to#restart the run,halten um#neu zu starten,maintenir confirmer#pour redémarrer la partie ,mantén confirmar para#reiniciar el intento,mantenha pressionado confirmar#para reiniciar a jogada ,확인을 버튼을 길게 눌러#게임 재시작,長押しで#やり直す
+26,,bomb to scrap,bombe um zu brechen,bombe pour détruire,bomba para desechar,use a bomba para transformar em sucata,폭탄 버튼을 눌러 무기 파괴,爆弾で破壊する
+27,,enables additive blend mode#for enemy lasers,erlaubt additiven blendmodus#für feindliche laser,mode de synthèse additive#pour les lasers ennemis,modo de mezcla aditiva#para láseres enemigos,ativa o modo de mesclagem#adicional para lasers inimigos ,적 레이저에#발광 효과 적용,敵のレーザーに#ブレンドモードを追加
+28,,controller option#disables stick fire,kontrolleroption#schaltet auto. stickfeuern aus,option de manette#désactive le stick de tir,opción para mando#desactiva las palancas,opção de controle#desativa o tiro com analógico ,컨트롤러 설정#아날로그 스틱으로 발사 비활성화,コントローラーオプション#スティックでの発射をオフにする
+29,,assist aim with a#laser pointer,zeichnet einen zielstrahl#beim zielen,aide à la visée avec#pointeur laser,puntería asistida con#puntero láser,assistência de mira com um#indicador de laser,레이저 조준선으로#조준 도움,レーザーポインターで#照準アシスト
+30,,enables touchscreen for#menus and aiming,erlaubt touchscreen#für menu und zielen,active l'écran tactile pour#les menus et la visée,activa la pantalla táctil#en menús y apuntado,ativa o touchscreen para#menus e mira,메뉴 조작 및 조준에#터치스크린 활성,タッチスクリーンを#メニューとエイムで有効にする
+31,,controller option#disables move stick aim,kontroller option#schaltet stickbewegung aus,option de manette#désactive le stick directionnel avec la visée,opción para mando#anula apunt. con stick mov.,opção do controle#desativa a mira do direcional,컨트롤러 설정#아날로그 스틱으로 조준 비활성화,コントローラーの設定#移動スティックのエイムを無効にする
+32,,disables move stick aim,schaltet stickzielen aus,désactive le stick directionnel avec la visée,anula apunt. con stick mov.,desativa a mira do direcional,이동 스틱으로 조준 비활성화,移動スティックのエイムを無効にする
+33,,disables stick fire,schaltet auto. stickfeuern aus,désactive le stick de tir,desactiva las palancas,desativa o disparo com o botão analógico,아날로그 스틱으로 발사 비활성화,スティックでの発射をオフにする
+34,,controller option#toggles vibration,kontroller option#vibration aus order an,option de manette#active/désactive la vibration,opción para mando#alterna la vibración,opção do controle#ativa/desativa a vibração,컨트롤러 설정#진동 활성화,コントローラーの設定#振動の切り替え
+35,,toggles vibration,vibration aus order an,active/désactive la vibration,alterna la vibración,ativa/desativa a vibração,진동 활성화/비활성화 전환,振動の切り替え
+36,,controller option#changes controller graphics,kontroller option#wechselt kontroller bild,option de manette#change l'image de la manette,opción para mando#cambia los iconos del mando,opção do controle#altera os ícones do controle,컨트롤러 설정#버튼 그래픽 설정,コントローラーの設定#コントローラーのグラフィックの変更
+37,,toggles aim assist,schaltet zielassist.#aus and ein,active/désactive l'aide à la visée,alterna la puntería asistida,ativa/desativa a assistência de mira,조준 도움 활성화,エイムアシストの切り替え
+38,,controller option#toggles aim assist,kontrolleroption#schaltet zielassist. um,option de manette#active/désactive l'aide à la visée,opción para mando#alterna la puntería asist.,opção do controle#ativa/desativa a assistência de mira,컨트롤러 설정#조준 도움 활성화,コントローラーの設定#エイムアシストの切り替え
+39,,alters aim assist range,ändert die stärke#der zielassistänz,change la portée d'aide à la visée,ajusta el rango de asist.,altera o alcance da assistência de mira,조준 도움 거리 변경,エイムアシストの範囲の変更
+40,,controller option#alters aim assist range,kontrolleroption#ändert die zielassistänz,option de manette#change la portée d'aide à la visée,opción para mando#ajusta el rango de asist.,opção do controle#altera o alcance da assistência de mira,컨트롤러 설정#조준 도움 거리 설정,コントローラーの設定#エイムアシストの範囲の変更
+41,,displays art#in the sidebars,zeigt ein hintergrund#auf den seiten,affiche un dessin#dans les barres latérales,muestra un diseño#en las barras laterales,exibe a arte#nas barras laterais,좌우 여백에#추가 그림 표시,サイドバーに#アートを表示

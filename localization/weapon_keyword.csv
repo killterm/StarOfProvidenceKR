@@ -1,0 +1,119 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,piercing,bohrend,perforation,penetrante,perfuração,관통,貫通
+1,,ricochet,ricochet,ricochet,rebote,ricochete,도탄,跳弾
+2,,split,streuschuss,division,división,fracionamento,분리,散弾
+3,,homing,zielsuchend,guidage,guiada,teleguiado,유도,自動誘導
+4,,triple,dreifach,triple,triple,triplo,삼중,トリプル
+5,,knockback,aufprall,recul,empuje,empurrão,밀치기,ノックバック
+6,,giant,riesig,géant,gigante,gigante,거대,巨大
+7,,reflective,reflektion,renvoi,reflectante,refletivo,반사,反射
+8,,charges faster,schnelles laden,charge rapide,carga rápida,carregamento rápido,고속충전,高速装填
+9,,wider spray,weiter schusswinkel,large dispersion,dispersión,dispersão,넓은 분사,広い発射範囲
+10,,chain lightning,kettenblitz,chaîne d'éclairs,cadena de rayos,cadeia de raios,연쇄 번개,チェーンフラッシュ
+11,,shotgun style,explosives entladen,fusil à pompe,tipo escopeta,tipo espingarda,산탄 사격,散弾銃型
+12,,finale,finale,achèvement,finalización,disparo final,피날레,フィナーレ
+13,,crossbeam,kreuzlaser,laser croisé,haz cruzado,raio cruzado,십자 빔,クロスレーザー
+14,,twinshooter,doppelschuss,double tir,disparo doble,tiro duplo,쌍열포,ダブルショット
+15,,pulsewaves,pulswellen,impulsion,ondas de pulso,ondas de pulso,펄스 파동,パルス波
+16,,overheat,aufgehitzt,surchauffe,sobrecalentamiento,superaquecimento,과열,加熱
+17,,shrapnel,schrapnell,mitraille,metralla,estilhaços,유산탄,シュラップネル
+18,,phasing,warp-schuss,distorsion,fase,trespasse,통과,ワープショット
+19,,surge,uberladung,surtension,aluvión,surto,쇄도,サージ
+20,,burst,salvo,rafale,ráfaga,explosão,점사,バースト
+21,,quick,geschickt,rapide,rápida,rapidez,고속충전,即時
+22,,gatling,deckfeuer,mitrailleuse,ametralladora,metralhadora,연사식,援護射撃
+23,,ringshot,drehwurf,tir conjoint,tiro conjunto,tiro conjunto,고리 발사,リングショット
+24,,instant recall,ruckruf,rappel,reobtención instantánea,retorno imediato,즉시 호출,即時リコール
+25,,shielded,schild,protégé,protección,proteção,보호,シールド
+26,,lance,lanze,lance,ristra,cordão,일렬,ランス
+27,,chariot,palisade,chariot,cuadriga,muralha,전차,戦車
+28,,heavy,schwer,lourd,pesada,pesado,중형,重い
+29,,bloodlust,blutdurst,sanguinaire,sed de sangre,sede de sangue,피의 욕망,血の渇き
+30,,freeze,frost,gel,congelación,congelante,빙결,凍結
+31,,continuous,dauerhaft,continu,constante,contínuo,연속,連続
+32,,align,eingestimmt,alignement,alineación,alinhamento,정렬,調整
+33,,consecrated,geweiht,consacrée,sagrada,consagrado,축성,聖別
+34,,antimagic,antimagie,anti-magie,antimagia,antimagia,항마,反魔法
+35,,akashic,akasha,akashique,akásica,akásico,신비,アーカシャ
+36,,disrupting,disruptiv,perturbatrice,alteradora,perturbadora,분해,破壊的
+37,,backblast,druckwell,onde de poussée,explosión trasera,explosão traseira,역분사,圧力波
+38,,infested,befall,infesté,infectada,infestado,기생,蔓延
+39,,swarming,schwärmen,essaim,enjambre,enxameação,공생,スワーム
+40,,drag,zug,attraction,atracción,atração,끌기,ドラッグ
+41,,instant hit,detonation,coup instantané,impacto instantáneo,acerto instantâneo,즉시 착탄,即時ヒット
+42,,overcharge,detonation,surcharge,sobrecarga,sobrecarga,과충전,オーバーチャージ
+43,,high-caliber,großer kaliber,gros calibre,alto calibre,calibre grosso,대구경,大口径
+44,,hitstreak,konzentration,tirs en série,concentración,sequência de tiros,집중,集中
+45,,backshot,rückschuss,tir arrière,tiro trasero,tiro traseiro,후방 발사,反動
+46,,wall-breaker,wandbrecher,brise-murs,rompemuros,quebra-paredes,벽 파괴,ウォールブレーカー
+47,,all pierce,bohrend,perforation totale,penetración total,perfura-tudo,전부 관통,全貫通
+48,,holy,heilig,saint,halo,sagrado,신성,聖なる
+49,,hunter,jäger,chasseur,cazadora,caçador,사냥,ハンター
+50,,ammo leak,ammo verlust,fuite de munitions,munición ineficiente,vazamento de munição,총탄 유출,弾薬損失
+51,,ammo steal,ammo diebstahl,vol de munitions,robo de munición,roubo de munição,총탄 절도,弾薬盗難
+52,,super galactic,supergalaktisch,super galactique,supergaláctica,supergaláctico,초은하,極大
+53,,heaven-piercing,himmel-durchdringend,divinité,penetración divina,perfuração divina,하늘분쇄,天空貫通
+54,,all-blast,verwüstung,destruction,devastadora,devastação total,전부 폭발,荒廃
+55,,echo,echo,écho,eco,eco,공명,エコー
+56,,unstable,instabil,instable,inestable,instável,불안정,不安定
+57,,sticky bombs,klebrig,bombes collantes,bomba adhesiva,bombas adesivas,끈끈이 폭탄,粘着爆弾
+58,,remote trigger,auslöser,détonation à distance,detonación remota,detonação remota,원격 폭발,遠隔発動
+59,,lunge,ausstoß,avancée brutale,estocada,investida,돌격,突進
+60,,pin,stecker,immobilisation,inmovilización,fixação,부착,固定
+61,,enigmatic,enigmatisch,énigmatique,enigmática,enigmático,수수께끼,神秘
+62,,excavate,ausgrabung,excavation,excavadora,escavar,채굴,発掘
+63,,auto-hammer,autohammer,automarteau,automartillo,automartelo,속사,自動ハンマー
+64,,curse of pain,schmerzfluch,sort de douleur,maldición dolorosa,maldição da dor,고통의 저주,苦痛の呪い
+65,,curse of numbness,taubfluch,sort de torpeur,maldición mutiladora,maldição da dormência,무통의 저주,痺れの呪い
+66,,curse of fatigue,mattfluch,sort de fatigue,maldición fatigante,maldição do cansaço,탈진의 저주,疲労の呪い
+67,,curse of stiffness,starrfluch,sort de raideur,maldición limitante,maldição da rigidez,경직의 저주,剛性の呪い
+68,,curse of haphephobia,haphefluch,sort d'haptophobie,maldición murofóbica,maldição da afefobia,접촉의 저주,接触恐怖の呪い
+69,,curse of paranoia,angstfluch,sort de paranoïa,maldición paranoica,maldição da paranoia,망상의 저주,恐怖の呪い
+70,,curse of chaos,chaosfluch,sort de chaos,maldición caótica,maldição do caos,혼돈의 저주,混沌の呪い
+71,,sharpshooter,scharfschütze,franc-tireur,francotiradora,franco-atirador,명사수,スナイパー
+72,,impale,spieß,empalement,empalamiento,espetada,꿰뚫기,突き刺す
+73,,sacred,gesegnet,sacré,divina,sagrada,성전,神聖
+74,,entropic,entropisch,entropie,entrópica,entrópica,엔트로피,エントロピー
+75,,plague,plage,fléau,enfermedad,praga,역병,災難
+76,,crossfire,kreuzfeuer,tirs croisés,fuego cruzado,fogo cruzado,십자포화,十字砲火
+77,,precipitate,regen,précipitation,diluvio,chuva,촉발,促進
+78,,4th visitor,4ter besucher,4e visiteur,cuarto visitante,4º visitante,4번째 방문자,四人目の訪問者
+79,,overclock,übertakt,surcadence,aceleración,dilúvio,오버클럭,オーバークロック
+80,,void,leerraum,néant,vacío,vazio,공허,虚空
+81,,frontload,frontgeladen,charge frontale,carga frontal,dose de carga,초탄,前倒し
+82,,entrench,verschanzt,retranché,trinchera,entrincheirar,참호,塹壕
+83,,firelance,feuerlanze,lance de feu,lanza ígnea,lança de fogo,화염창,火槍
+84,,erupt,ausbruch,éruption,erupción,erupção,분출,噴火
+85,,rupture,durchbruch,rupture,ruptura,rompimento,파열,破裂
+86,,execute,richtend,exécution,ejecución,execução,처형,執行
+87,,wall slam,wandhieb,coup de mur,golpe de muro,batida na parede,벽 충돌,ウォールスラム
+88,,wall crawl,wandkriechend,rase-murs,trepamuros,rastejo em paredes,벽 기어가기,ウォールクロール
+89,,cleaner,saäuberer,nettoyeur,limpiadora,limpador,청소부,清掃員
+90,,haphephilia,wandnah,haptophilie,murofilia,afefilia,접촉 선호,接触恐怖
+91,,arcane feedback,zauberrückruf,intensité occulte,influencia arcana,influência arcana,신비한 반향,神秘の呼応
+92,,lucky sevens,glückssieben,sept de chance,siete de la suerte,sete da sorte,럭키 세븐,ラッキーセブン
+93,,bio-electric,bioelektrisch,bioélectrique,bioeléctrica,bioelétrico,생체전기,生体電気
+94,,side blade,seitenschwert,lame secondaire,hoja auxiliar,lâmina lateral,보조 칼날,サイドソード
+95,,hunter add-on,jäger add-on,bonus de chasseur,mod de caza,complemento de caça,사냥꾼 보조장비,ハンターの付属品
+96,,volatile,flüchtig,volatile,volátil,volátil,폭발성,揮発性
+97,,razor,klinge,rasoir,cuchilla,navalha,원형톱,カミソリ
+98,,runes,runen,runes,runas,runas,룬,ルーン
+99,,temporally destabilized,zeitdestabilisiert,instabilité temporelle,inestabilidad temporal,instabilidade temporária,일시적 불안적,一時的な不安定
+100,,living walls,lebende wände,murs vivants,muros vivientes,paredes vivas,살아있는 벽,動く壁
+101,,third-party cheats,dritte-party cheats,trucs de tiers,trucos de terceros,trapassas de terceiros,서드파티 치트,第三者の裏切り
+102,,arcane vessel,arkangefäß,réceptacle occulte,recipiente arcano,nave arcana,신비한 그릇,神秘の器
+103,,revenge,rache,revanche,venganza,vingança,복수,復讐
+104,,core compression,kernkomprimierung,compression de noyau,compresión de núcleo,compressão de núcleo,코어 압축,コア圧縮
+105,,lashout,aushieb,déchaînement,latigazo,revolta,질책,暴言
+106,,rescindant,hohlruf,annulateur,anuladora,rescindente,재심사,撤回
+107,,vigil,wacht,vigile,vigilancia,vigília,경계,警備隊
+108,,recycle,recycling,recyclage,reciclaje,reaproveitamento,재활용,再利用
+109,,shredder,shredder,broyage,trituradora,picador,분쇄,シュレッダー
+110,,shockwave,schockwelle,onde de choc,onda de choque,onda de choque,충격파,衝撃波
+111,,aftershock,nachbeben,réplique,réplica,abalo secundário,여진,余震
+112,,imbue,durchwirkung,imprégnation,imbuida,instigar,융합,衝撃
+113,,bullet catch,kugelfang,attrape-balles,atrapabalas,captura de bala,총탄잡이,弾丸キャッチ
+114,,reap,ernte,moisson,siega,ceifar,거두기,刈る
+115,,harvest,ertrag,récolte,cosecha,colheita,수확,収穫
+116,,return,rückkehr,retour,retorno,retorno,귀환,戻る
+117,,absorb,absorption,absorption,absorción,absorção,흡수,吸収

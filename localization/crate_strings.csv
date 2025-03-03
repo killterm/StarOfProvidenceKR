@@ -1,0 +1,14 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+,Crate types.,,,,,,,
+0,,medkit##/c5contains:  medical supplies,arzneikasten##/c5enthält:  medizin,kit de soins##/c5contient :  matériel médical,botiquín##/c5contiene:  material médico,kit médico##/c5contém:  suprimentos médicos,구급 상자##/c5내용물: 치료 물자,医療品一式##/c5中身: 医療用品
+1,,bomb case##/c5contains:  powerful explosives,bombenkiste##/c5enthält:  explosiver bestand,boîte de bombes##/c5contient :  puissants explosifs,caja de bomba##/c5contiene:  explosivos potentes,caixa de bomba##/c5contém:  explosivos poderosos,폭탄 상자##/c5내용물: 강력한 폭발물,爆弾の箱##/c5中身: 強力な爆発物
+2,,gamepak##/c5contains:  various cartridges,spielpackung##/c5enthält:  verschiedene steckmodule,kit de jeu##/c5contient :  plusieurs cartouches,pack de juegos##/c5contiene:  varios cartuchos,pacote de jogos##/c5contém:  vários cartuchos,게임 팩##/c5내용물: 다양한 카트리지,ゲームパック##/c5中身: 様々な薬包
+3,,arms surplus##/c5contains:  deadly weaponry,waffenladung##/c5enthält:  tödliche waffen,surplus d'armes##/c5contient :  arsenal mortel,armas extra##/c5contiene:  armamento letal,excedente de armas##/c5contém:  armamento mortal,무기 상자##/c5내용물: 위험한 무기,武器の箱##/c5中身: 強力な武器
+4,,museum shipment##/c5contains:  antique weaponry,reliktsarg##/c5enthält:  eine einzigartige waffe,caisse de musée##/c5contient :  armes antiques,envío de museo##/c5contiene:  armamento antiguo,remessa para museu##/c5contém:  armamento antigo,골동품 상자##/c5내용물: 유니크 무기,遺物の箱##/c5中身: アンティーク武器
+5,,mystery box##/c5contains:  could be anything,unbekannte kiste##/c5enthält:  könnte alles sein,boîte mystère##/c5contient :  qui sait ?,caja misteriosa##/c5contiene:  cualquier cosa,caixa misteriosa##/c5contém:  pode ser qualquer coisa,수수께끼 상자##/c5내용물: 모든 것이 나올 수 있음,謎の箱##/c5中身: 謎
+,AB replacement.,,,,,,,
+7,,toolbox##/c5contains:  usable items,werkzeugkasten##/c5enthält:  benutzbare sachen,boîte à outils##/c5contient :  objets à utiliser,caja de herramientas##/c5contiene:  consumibles,caixa de ferramentas##/c5contém:  itens utilizáveis,도구 상자##/c5내용물: 사용 아이템,ツールボックス##/c5中身: 役立つアイテム
+,Prompts.,,,,,,,
+8,,unlock,öffnen,ouvrir,abrir,abrir,해제,アンロック
+9,,ammo,ammo,munitions,munición,munição,잔탄,弾薬
+10,,need ammo,braucht ammo,besoin de munitions,falta munición,precisa de munição,잔탄 필요,弾薬が必要

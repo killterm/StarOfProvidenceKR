@@ -1,0 +1,38 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,hack,hacken,pirater,hackear,hackear,해킹,ハッキング
+1,,difficulty >>,schwergrad >>,difficulté >>,dificultad >>,dificuldade >>,난이도>>,難易度>>
+2,,layers     >>,schichten  >>,niveaux >>,capas >>,camadas >>,개수  >>,レイヤー>>
+3,,easy peasy,einfach,du gâteau,pan comido,moleza,매우 쉬움,簡単
+4,,kinda tricky,knifflig,un peu dur,complicadillo,meio complicado,약간 까다로움,ちょっと難しい
+5,,highly secure,sehr sicher,super sécurisé,muy seguro,extremamente seguro,고급 보안,かなり安全
+6,,daemon-proofed,daemonensicher,anti-daemons,antidaemon,à prova do daemon,철통 데몬 방어,悪魔対策済み
+7,,on_success >>,erfolg     >>,réussite >>,por_éxito >>,com_sucesso >>,성공_시>>,成功時>>
+8,,on_failure >>,fehlschlag >>,échec >>,por_fallo >>,com_fracasso >>,실패_시>>,失敗時>>
+9,,take.damage(),nimm.schaden(),subir.dégâts(),daño.recibido(),sofrer.dano(),피해_입음() ,被ダメージ()
+10,,do.nothing(),nichts.passiert(),ne.rien.faire(),sin.efectos(),nada.a.fazer(),아무일도_없음() ,何もしない()
+11,,attempts.left(,versuche.übrig(,essais.restants(,intentos.rest(,tentativ.rest.() ,남은_시도() ,残り回数()
+12,,open.sesame(),öffne.tür(),sésame.ouvre-toi(),ábrete.sésamo(),abre-te.sésamo(),열려라_참깨() ,ドアを開ける()
+13,,init.hack(),init.hack(),init.piratage(),inic.hackeo(),iniciar.hackeamento(),해킹_개시() ,情報ハッキング()
+14,,weapon.up(),mehr.waffen(),arme.augmentée(),aumento.arma(),aumento.de.arma(),무기_추가() ,武器の数アップ()
+15,,price.down(),preis.runter(),prix.baissé(),rebaja.precio(),preço.reduzido(),가격_감소() ,値下げ()
+16,,upgrades.up(),mehr.upgrades(),améliorations.bonus(),más.mejoras(),aumento.de.aprim() ,업그레이드_추가() ,アップグレード.up()
+17,,forcefield.down(),kraftfeld.runter(),champ.de.force.baissé(),anular.barrera(),queda.de.barreira() ,방어막_해제() ,フォースフィールド.ダウン()
+18,,item.upgrade(),belohnung.besser(),amélioration.objet(),mejora.objeto(),aprimoramento.de.item(),아이템_강화() ,アイテム.アップグレード()
+19,,collect(),sammeln(),obtenir(),obtener(),coletar(),획득() ,集める()
+20,,create.reward(),belohnung(),récompense(),recompensa(),aprim.de.item() ,보상_생성() ,報酬.作成()
+21,,active.up(),mehr.waffen(),active.bonus(),aumento.activa(),aumento.ativado(),사용아이템_추가() ,アクティブアップ()
+22,,careful!,vorsicht!,attention !,¡cuidado!,cuidado!,조심해라!,慎重に!
+23,,collect!,sammle!,récupère ça !,¡obtén eso!,colete!,모아라!,回収!
+24,,loop!,durch!,boucle !,¡bucle!,loop!,이어라!,ループ!
+25,,navigate!,navigiere!,fraye-toi un chemin !,¡ábrete paso!,navegue!,빠져나가라!,操縦する!
+26,,block!,blocke!,bloque !,¡bloquea!,bloqueie!,막아라!,ブロック!
+27,,firewall!,firewall!,mur de feu !,¡cortafuegos!,firewall!,통과해라!,火の壁!
+28,,survive!,überlebe!,survis !,¡sobrevive!,sobreviva!,폭발을 피해라!,生き残る!
+29,,pick!,nimm!,choisis !,¡escoge!,escolha!,골라라!,拾う!
+30,,math!,mathe!,calcule !,¡calcula!,calcule!,문제를 풀어라!,計算する!
+31,,shoot!,feuer!,tire !,¡dispara!,atire!,맞춰라!,撃つ!
+32,,repeat!,mache nach!,recommence !,¡repite!,repita!,따라해라!,繰り返す!
+33,,dig!,grabe!,creuse !,¡cava!,cave!,파라!,掘る!
+34,,harvest!,nimm auf!,récolte !,¡cosecha!,colha!,모아라!,収穫する!
+35,,pick highest!,kleinste zahl!,choisis le plus élevé !,¡elige: más alto!,escolha o mais alto!,가장 높은 것은?,一番高いものを拾う!
+36,,pick lowest!,größte zahl!,choisis le moins élevé !,¡elige: más bajo!,escolha o mais baixo!,가장 낮은 것은?,一番低いものを拾う!

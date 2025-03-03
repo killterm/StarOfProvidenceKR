@@ -1,0 +1,119 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,goes through the first enemy,durchbohrt den ersten feind,traverse le premier ennemi,atraviesa al primer enemigo,atravessa o primeiro inimigo,첫 번째로 적중한 적을 관통,最初の敵を貫通する
+1,,bounces off of walls,von wanden reflektiert,rebondit sur les murs,rebota conta los muros,ricocheteia nas paredes,총탄이 벽에 튕겨나감,壁に当たると跳ね返る
+2,,splits on impact,zweiteilt sich beim treffer,se divise à l'impact,se divide con el impacto,divide no impacto,착탄 후 분리됨,衝撃を受けると分裂する
+3,,homes onto enemies,sucht feinde auf,se dirige sur les ennemis,se dirige de forma automática#hacia los enemigos,persegue inimigos,적에게 유도됨,敵を追尾する
+4,,"fires in threes, but fires slower","feuert in dreiern, aber langsamer","tire par trois, mais moins vite","dispara tres balas, pero más despacio","dispara três balas de uma vez,#mas mais devagar","3발을 동시에 쏘지만, 연사가 느려짐",三連射するが、連射速度が遅くなる
+5,,pushes enemies back,stößt feinde zurück,repousse les ennemis,empuja a los enemigos,empurra os inimigos para trás,맞은 적을 밀침,敵を押し戻す
+6,,extra large,extra groß,super grand,extragrande,extragrande,거대한 투사체,特大
+7,,reflects bullets back,reflektiert feuer zurück,renvoie les projectiles,refleja las balas,reflete balas,적탄을 반사함,弾丸を反射する
+8,,can be fired quicker,geringere abklingzeit,peut s'utiliser plus vite,puede dispararse más rápido,pode disparar mais rápido,더 빨리 발사 가능,連射速度が上がる
+9,,greater spread and damage,"weniger akkurat, starker",dispersion et dégâts augmentés,más dispersión y daño,maior propagação e dano,공격력과 발사 각도가 크게 증가,攻撃範囲とダメージが上昇する
+10,,arcs between enemies,durch feinde geleitet,crée un arc entre les ennemis,crea arcos entre los enemigos,arqueia entre inimigos,적 사이로 튕기는 번개 방출,敵に目掛けて飛んで行く
+11,,shoots in bursts,viele schüsse auf ein mal,tire en rafales,dispara ráfagas,dispara em rajadas,몇 발을 빠르게 발사,バースト射撃が可能になる
+12,,last shot is extra powerful,machtiger endschuss,le dernier coup est super puissant,último disparo más potente,o último tiro é extrapoderoso,마지막 사격이 더욱 강해짐,最後の発砲の威力が上がる
+13,,radiates side lasers,feuert seitenlaser,émet des lasers latéraux,emite láseres laterales,irradia lasers laterais,좌우로 추가 레이저 발사,側面からレーザーを放射する
+14,,fires in twos,feuert in zweiern,tire en double,disparo doble,dispara duas balas,두 발을 동시에 발사,二連射する
+15,,radiates bullets,feuert projektile,émet des balles,emite balas,irradia balas,총탄을 방사함,弾丸を発射する
+16,,area of effect damage over time,flächenschaden über zeit,dégâts de zone sur la durée,daño prolongado con área de efecto,dano de área de efeito#ao longo do tempo,범위 내 초당 피해,効果が及ぶ範囲に時間経過ダメージ
+17,,explodes into bullets,explodiert in schüsse,explose en projectiles,dispara balas al explotar,explode em balas,폭발 후 총탄을 흩뿌림,爆発して弾丸が出現する
+18,,"wraps through boundaries, reduced ammo",stößt alle grenzen durch,"téléporte à travers#les obstacles, munitions réduites",las balas reaparecen por el otro lado#munición reducida,"ultrapassa limites, munição reduzida","가장자리를 통과함, 잔탄 감소",貫通性が上昇し弾薬が減少する
+19,,arcs to enemies when fully charged,schockt feinde wenn voll aufgeladen,crée un arc entre#les ennemis avec munitions pleines,crea arcos entre#los enemigos si está cargada,arqueia para os inimigos#quando totalmente carregada,최대 충전 시 적 사이를 튕김,満タンまで溜めると敵目掛けて放射する
+20,,fires in short bursts,feuert jeweils ein salvo,tirs en petites rafales,dispara ráfagas cortas,dispara em rajadas curtas,점사 형태로 발사,短い間隔で射撃する
+21,,increased attack speed,erhöhte angriffsgeschwindigkeit,vitesse d'attaque augmentée,velocidad de ataque aumentada,aumento da velocidade de ataque,연사 속도가 증가,攻撃速度が上がる
+22,,"weaker, but fires rapidly","schwächer, aber feuert schneller","plus faible, mais plus rapide","más débil, pero dispara más rápido","mais fraco, mas dispara rapidamente","약하지만, 연사 속도가 크게 증가",弱体化するが、連射速度が上がる
+23,,fires all razors at once,feuert alle klingen gleichzeitig,tire tous les rasoirs d'un coup,dispara todas las cuchillas a la vez,dispara todas as navalhas de uma vez,모든 원형톱을 한 번에 발사,全てのカミソリを同時に発射する
+24,,blades recall immediately on impact,bei treffern sofort zurück,les lames reviennent à l'impact,las cuchillas regresan al impactar,as lâminas retornam#imediatamente após o impacto,충돌 후 즉시 원형톱 횟수,衝撃を受けた時、即座に刃を呼び寄せる
+25,,block bullets when idle,klingen dienen als deckung,bloque les balles pendant l'inactivité,bloquea las balas en parado,bloqueia balas quando estiver parado,대기 시 적탄을 소거,使用していない時、弾丸をブロック
+26,,forms a line in front of you,formiert eine linie,forme une ligne devant toi,forma una hilera frente a ti,forma uma linha de proteção#na sua frente,전방 일렬로 배치,前方にラインを形成する
+27,,forms a facade in front of you,formiert sich um deine flanken,forme une façade devant toi,forma un muro frente a ti,forma um cordão de proteção#na sua frente,전방 원호꼴로 배치,前方にファサードを形成する
+28,,"powerful, but slows you down","langsam, aber stark","puissant, mais te ralentit","potente, pero te ralentiza","poderoso, mas diminui#a velocidade de movimento","강력하지만, 공격 시 느려짐",威力は高いが自分の動作が鈍る
+29,,charged by killing enemies quickly,durch zerstörung von feinden geladen,charge en tuant rapidement des ennemis,se carga al eliminar enemigos rápido,carrega ao matar#inimigos rapidamente,적을 처치할수록 빨리 충전됨,敵を即座に倒すとチャージされる
+30,,slows enemies on hit,friert feinde ein,ralentit les ennemis à l'impact,el impacto ralentiza a los enemigos,desacelera os inimigos ao acertar,적 공격 시 느려짐,命中させた敵の動きを鈍くする
+31,,fires constantly,konstanter feuer,tire en continu,dispara de forma constante,dispara constantemente,끊임없이 발사 가능,発砲し続ける
+32,,moves with you,folgt deiner bewegung,se déplace avec toi,sigue tus movimientos,se move com você,나와 함께 움직임,一緒に移動する
+33,,"+35% damage vs ghosts, purges them","+35% schaden an geister, saübert sie","+35 % de dégâts#contre les fantômes, les purge",+35% de daño contra fantasmas#y les aplica purga,+35% de dano contra#fantasmas e os expurga,"언데드 대상 피해 +35%, 대상을 정화함",ゴーストへのダメージが35%上昇し、彼らを一掃する
+34,,"+35% damage vs mages, purges them","+35% schaden an magier, saübert sie","+35 % de dégâts#contre les mages, les purge",+35% de daño contra magos#y les aplica purga,+35% de dano contra#magos e os expurga,"마법사 대상 피해 +35%, 대상을 정화함",魔導士へのダメージが35%上昇し、彼らを一掃する
+35,,"+35% damage vs constructs, purges them","+35% schaden an konstrukte, saübert sie","+35 % de dégâts#contre les constructions, les purge",+35% de daño contra constructos#y les aplica purga,+35% de dano contra#conctrutos e os expurga,"인공물 대상 피해 +35%, 대상을 정화함",建築物へのダメージが35%上昇し、それらを一掃する
+36,,"+35% damage vs machines, purges them","+35% schaden an maschinen, saübert sie","+35 % de dégâts#contre les machines, les purge",+35% de daño contra máquinas#y les aplica purga,+35% de dano contra#máquinas e as expurga,"기계 대상 피해 +35%, 대상을 정화함",対機械 +35%ダメージ、パージ
+37,,knockback nearby enemies when fired,stosst beim feuer feinde zuruck,repousse les ennemis proches en tirant,disparar empuja a los enemigos cercanos,afasta inimigos próximos ao disparar,발사 시 주변 적들을 밀침,発砲時、近くの敵をノックバック
+38,,enemies release swarmers on death,feinde explodieren in schwarmer,les ennemis libèrent#des bourdrones en mourant,los enemigos lanzan zánganos al morir,inimigos liberam enxamers ao morrer,맞은 적이 사망 시 스워머 방출,敵が死ぬとスワーマーを放つ
+39,,chance of firing a swarmer,chance schwarmer zu feuern,chance de tirer un bourdrone,probabilidad de disparar un zángano,chance de disparar um enxamer,일정 확률로 스워머를 방출,確率でスワーマーを放つ
+40,,drags enemies along,zerrt feinde mit,attire les ennemis,atrae a los enemigos,arrasta os inimigos junto,맞은 적을 끌어당김,敵を巻き込む
+41,,hits instantly,trifft sofort,frappe instantanément,impacta al instante,acerta instantaneamente,즉시 착탄,即座にヒットを命中させる
+42,,increased charge capacity,erhöhte kapazität,augmente la capacité de charge,capacidad de carga aumentada,maior capacidade de carga,충전량 증가,チャージ上限上昇
+43,,"stronger, but fires slower","stärker, aber langsamer","plus puissant, mais plus lent","más potente, pero dispara#más despacio","mais forte, mas dispara mais devagar","공격력 증가, 연사 감소",威力は上がるが発射速度が遅くなる
+44,,"+firerate on hit, reset on miss",+feuerrate solange man trifft,cadence de tir à l'impact augmentée,"más cadencia al impactar,#se reinicia al fallar","mais taxa de disparo#ao acertar, reicinia ao errar","적중 시 연사 증가, 빗나갈 시 초기화",命中すると連射速度上昇、ミスでリセット
+45,,also shoots behind you,schiesst auch nach hinten,tire aussi en arrière,también disparas por la parte trasera,também dispara por trás,뒤쪽으로도 공격 발사,背後の敵にも発砲する
+46,,destroys most walls,zerstört meiste wände,détruit la plupart des murs,destruye la mayoría de los muros,destrói a maioria das paredes,대부분의 벽을 파괴,ほとんどの壁を破壊する
+47,,goes through all enemies,durchbohrt alle feinde,traverse tous les ennemis,atraviesa a todos los enemigos,atravessa todos os inimigos,모든 적을 관통함,全ての敵を貫通する
+48,,divine empowerment,mit macht gesegnet,pouvoir divin,fortalecimiento divino,empoderamento divino,신성한 강화,聖なる強化
+49,,hunt marked enemies for buffs,die jagd beginnt,avantages en chassant#les ennemis marqués,ventajas al cazar a enemigos marcados,persegue os inimigos marcados,표식이 걸린 적을 공격하여 강화,マークされた敵を狩りバフを得る
+50,,loses ammo over time,vierliert ammo über zeit,perd des munitions avec le temps,pierde munición con el tiempo,perde munição com o tempo,점차 잔탄을 잃음,時間経過で弾薬を失う
+51,,gains ammo on kill,zerstöre feinde für ammo,gagne des munitions#en éliminant des ennemis,obtiene munición al eliminar enemigos,ganha munição ao matar,처치 시 잔탄 회복,キルした時に弾薬を得る
+52,,cannot stop firing,unaufhaltsam,impossible d'arrêter de tirer,no puede dejar de disparar,não pode parar de disparar,사격을 멈출 수 없음,発砲が止まらなくなる
+53,,invulnerable while firing,unverwundbar,invulnérable en tirant,invulnerable mientras dispara,fica invulnerável ao disparar,사격 중 피해 면역,発砲中、無敵になる
+54,,splash damage hits entire room,trifft alles,dégâts collatéraux dans la salle,el daño se propaga por toda la sala,dano se espalha pela sala inteira,방사 피해가 방 전체로 확산,部屋全体にスプラッシュダメージ
+55,,damage increases on bounce,extra schaden beim abprallen,les dégâts augmentent au rebond,el daño aumenta con los rebotes,o dano aumenta ao ricochetear,튕길 때 마다 공격력 증가,跳ね返った時にダメージが上昇ｓｙｒｙ
+56,,reacts violently when split,reagiert kritisch wenn geteilt,réaction violente à la division,reacción violenta al dividirse,reação violenta ao se dividir,분리 시 격렬한 반응,分裂時に激しく反応する
+57,,adhesive bombs,klebrige bomben,bombes adhésives,bombas adhesivas,bombas que grudam,접착식 폭탄,粘着性のある爆弾
+58,,final shot activates bombs,bomben durch letzten schuss aktiviert,le dernier tir active les bombes,el último disparo activa bombas,tiro final ativa bombas,마지막 사격은 폭탄들을 기폭함,最後の一発で爆弾が発動する
+59,,increased melee damage while dashing,extra schaden nach tauchen,la propulsion augmente#les dégâts rapprochés,los impulsos infligen daño#cuerpo a cuerpo adicional,aumento do dano corpo#a corpo enquanto acelera,대시 중 근접 공격력 증가,ダッシュ中の近接ダメージ上昇
+60,,pins enemies to walls on impact,der feind wird festgenagelt,épingle les ennemis#aux murs à l'impact,inmoviliza a los enemigos#contra los muros al impactar,fixa os inimigos nas#paredes com o impacto,적중 시 적을 벽에 충돌,衝撃で敵を壁に固定する
+61,,???,???,???,???,???,???,???
+62,,uncover new rooms,kann neue räume aufdecken,révèle des salles,revela salas nuevas,revela novas salas,새로운 방을 발견,新しい部屋を見つける
+63,,rapidly unloads entire clip,entlädt das gesamte magazin,vide rapidement le chargeur entier,vacía el cargador rápidamente,descarrega rapidamente#o carregador inteiro,탄창을 빠르게 비움,全ての弾倉を素早く抜き取る
+64,,all damage taken is increased,du nimmst mehr schaden zu,augmente les dégâts subis,aumenta todo el daño recibido,aumenta todo o dano recebido,모든 입는 피해 증가,全ての被ダメージ上昇
+65,,all healing reduced to 1 hp part,heilung reduziert zu 1 hp teil,soins réduits de 1 fragment de pv,la curación se limita a 1 porción de ps,reduz toda a cura para 1 pedaço de pv,모든 회복이 1 HP 조각으로 감소,全ての回復量が1HPに減少
+66,,dash is weaker and recharges slower,tauchen ist langsam und lädt länger nach,propulsion plus#faible et recharge moins vite,el impulso es más débil y se#recarga más despacio,a aceleração é mais fraca#e recarrega mais devagar,대시가 약해지고 느리게 충전,ダッシュが弱くなり、チャージが遅くなる
+67,,aim restricted to 8 directions,kann nur in 8 richtungen zielen,visée restreinte à 8 directions,apuntado limitado a solo 8 direcciones,mira restrita a 8 direções,조준이 8방향으로 제한,照準が8方向に制限される
+68,,touching walls hurts,bleib fern von den wänden,toucher les murs inflige des dégâts,los muros infligen daño,tocar nas paredes causa dano,벽에 닿을 시 피해,壁に触れると痛い
+69,,you feel watched,du wirst beobachtet,tu te sens observé,sientes que te vigilan,você sente que há#alguém te observando,누군가 지켜보고 있음,監視されていると感じる
+70,,turns into a random curse on pick-up,zufälliger fluch,devient un sort aléatoire à la collecte,maldición al azar al obtener,se transforma em uma#maldição aleatória,획득 시 무작위 저주로 변함,ピックアップ時にランダムな呪いに変化
+71,,shoot weakspots for double damage,triff zenter der masse für extra schaden,vise les points faibles#pour doubler les dégâts,dispara a los puntos débiles#para infligir daño doble,dispare nos pontos fracos para causar dano duplo,약점을 맞추면 두 배의 피해,弱点を撃つとダメージが2倍になる
+72,,your bullets bleed enemies,deine schüsse bluten feinde aus,tes balles provoque le saignement,tus balas causan hemorragias,suas balas causam#sangramento no inimigo,총탄이 적을 출혈,弾丸が敵を出血させる
+73,,you gain an enchanted staff,ein magisches stab folgt dir,tu obtiens un sceptre magique,obtienes un bastón encantado,você ganha um cajado encantado,마법 지팡이를 같이 얻음,エンチャント・スタッフを得る
+74,,entropic energies infuse your runes,deine runen werden entropisch,les énergies entropiques infusent tes runes,la entropía alimenta tus runas,energias entrópicas#alimentam suas runas,엔트로피가 룬을 에워쌈,エントロピックのエネルギーがルーンに宿る
+75,,releases a cloud of toxic swarmers,setzt eine wolke toxischer schwärmer frei,libère un essaim de bourdrones toxiques,lanza una nube de zánganos tóxicos,libera uma nuvem de#enxamers tóxicos,유독한 스워머 구름을 방출,毒のスワーマーを放つ
+76,,"cannot aim, 4-way fire","kann nicht zielen, feuert in 4-richtungen","impossible de viser, tire dans les 4 sens","no puedes apuntar,#disparo en cuatro direcciones","não pode mirar,#dispara em 4 direções","조준 불가, 4방향 발사",狙いを定めず4方向から攻撃
+77,,violent rain crashes down from above,es regnet gewaltig von oben,une pluie torrentielle s'abat,provoca una lluvia violenta,faz uma chuva violenta cair,위에서 폭우가 내림,上空から激しい雨が降り注ぐ
+78,,"failed, but may help you yet","versagt, aber kann dir noch helfen","a échoué, mais peut t'aider","fracasó, pero puede ayudarte","fracassado, mas pode te ajudar","실패했지만, 여전히 당신을 도움",失敗したが、まだ役に立つかもしれない
+79,,gain up to 2x damage while not firing,schaden steigt bis zur 2x#wenn du nicht feuerst,obtiens jusqu'au double#des dégâts sans tirer,otorga hasta el doble de daño#mientras no disparas,ganhe até 2x mais dano#enquanto não estiver disparando,대기 시 공격력이 2배까지 증가,発射していない間、最大2倍のダメージを与える
+80,,enemies erase nearby bullets on death,feinde löschen nahe geschosse beim tod,les ennemis effacent#les balles proches en mourant,los enemigos eliminan#las balas cercanas al morir,inimigos eliminam balas#próximas ao morrer,적이 죽을 시 근처 적탄 소거,敵が死ぬと近くの弾を消す
+81,,deals increased damage at fuller ammo,mehr schaden wenn ammo voller ist,augmente les dégâts#infligés avec munitions pleines,inflige más daño#con la munición llena,causa mais dano quando#a munição está cheia,탄환이 가득 찰 수록 피해 증가,弾薬が一杯になるとダメージが増加する。
+82,,increased fire rate while not moving,feuert schneller wenn#du dich nicht bewegst,augmente la cadence de tir sans bouger,cadencia de tiro#aumentada en parado,aumento da taxa de#disparo quando estiver parado,움직이지 않을 시 연사 증가,移動していない時の連射速度が上がる
+83,,"fires faster, smaller, weaker blasts","feuert kleinere,#schwächere schüsse schneller","tire plus vite, coups plus faibles","tiros rápidos, balas pequeñas#y explosiones débiles","dispara rajadas mais rápidas,#menores e mais fracas",빠르고 약하고 작은 파동 발사,より速く、小さく、弱い爆風を発射する
+84,,fires projectiles in a burst,feuert eine kaskade von geschossen,tire des projectiles en rafales,dispara una cascada de proyectiles,dispara projéteis em rajada,점사 형태로 발사,バースト中に発射体を放つ
+85,,stuck spears are launched on death,speere in den feinden#gehen weiter beim tod,projète les lances plantées en mourant,las lanzas clavadas#salen disparadas al morir,atira as lanças presas ao morrer,적 처치 시 꽂힌 창이 발사됨,死亡時に突き刺さっている槍が発射する
+86,,instantly kills lesser enemies,tötet geringere feinde sofort,élimine instantanément#les ennemis plus faibles,mata al instante a los enemigos#más débiles,mata instantaneamente#inimigos menores,약한 적들을 즉사시킴,弱い敵を即死させる
+87,,launches walls at high speeds,blöcke werden zum bewegen gebracht,projette les murs à grande vitesse,lanza muros a gran velocidad,lança paredes em alta velocidade,빠른 속도로 벽 발사,壁を高速で発射する
+88,,travels along walls,geht an den wänden entlang,se déplace le long des murs,recorre los muros,viaja pelas paredes,벽을 따라 이동,壁に沿って移動する
+89,,killing strong enemies summons wiseguys,beschwört besserwisser beim fall starker gegner,éliminer des ennemis#forts invoque des mafiosos,invoca mafiosos al matar#a enemigos fuertes,matar inimigos fortes convoca sábios,강력한 적을 쓰러트리면 와이즈가이를 소환함,強敵を倒すとワイズガイを呼び出す
+90,,increased damage when touching a wall,mehr schaden beim wandanfassen,dégâts augmentés en touchant un mur,daño adicional al tocar un muro,dano aumentado ao#tocar uma parede,벽에 닿은 동안 공격력 증가,壁に触れるとダメージ上昇
+91,,increased damage per unique keyword,mehr schaden für jedes schlüsselwort,dégâts augmentés par mot-clé unique,daño adicional por cada palabra clave,dano aumentado por#palavra-chave única,유니크 키워드마다 공격력 증가,キーワード1つにつきダメージ上昇
+92,,every 7th shot is a critical hit,jeder 7te schuss ist kritisch,chaque 7e coup est critique,impacto crítico cada siete disparos,cada sétimo tiro é um acerto crítico,매 7번째 공격이 항상 치명타,7発目がクリティカルヒットになる
+93,,spawn a temporary thunderhead on kill,beim töten wird kurzzeitig ein kugelblitz erschafft,génère un nuage d'orage#temporaire à l'élimination,crea una nube rayo temporal al matar,gera uma nuvem de#trovoadas temporária ao matar,적 처치 시 일시적인 번개구체 생성,キル時に一時的な入道雲が発生する
+94,,bonus melee sword slash on a cooldown,ein extra schwerthieb mit etwas abklingzeit,coup d'épée bonus pendant la recharge,espadazo adicional#con tiempo de recarga,golpe de espada bônus#com um tempo de recarga,쿨다운 중 추가 검 공격,クールダウン中に追加近接攻撃が発生する
+95,,chance to fire an additional homing shot,chance ein zielsuchendes schuss abzufeuern,chance de tir guidé bonus,probabilidad de disparar#una bala guiada adicional,chance de disparar#um tiro teleguiado adicional,확률적으로 추가 유도 총탄 발사,確率で追尾性の弾丸を発射する
+96,,releases a burst of bullets on crit,bei kritischen treffern werden viele kugeln entfesselt,les dégâts critiques provoquent#une rafale de balles,los impactos críticos#lanzan una ráfaga de balas,causar um acerto crítico#libera uma rajada de balas,치명타 시 총탄 다발을 발사,クリティカル時に多くの銃弾を放つ
+97,,gain a razor,erhalte eine klinge,octroie un rasoir,otorga una cuchilla,concede uma navalha,원형톱 하나를 얻음,カミソリを得る
+98,,gain two orbital runes,erhalte zwei runen,octroie deux runes orbitales,otorga dos runas que orbitan a tu alrededor,concede duas runas#que orbitam ao redor,궤도를 도는 룬 두 개를 얻음,ルーンを2つ得る
+99,,may reverse in time on hitting a wall,kugel kann beim wandtreffer in zeit zurück resien,peut revenir dans le passé en attaquant un mur,puede regresar en el tiempo al golpear un muro,a bala pode voltar no tempo#ao acertar uma parede,벽을 맞추면 총탄이 시간을 역행함,壁に当たると時間内戻ることがある
+100,,the walls assist you,die wände helfen mit,les murs t'assistent,los muros te ayudan,as paredes te ajudam,벽이 당신을 도움,壁がアシストする
+101,,multiplier changes are doubled#multiplier partially affects damage,multiplier änderungen verdoppelt#multiplier beeinflüsst schaden,changements de multiplicateur doublés#le multiplicateur affecte en partie les dégâts,el multiplicador cambia el doble de rápido#el multiplicador afecta al daño parcialmente,as mudanças no multiplicador são duplicadas#o multiplicador afeta parcialmente o dano,배율 증감이 2배가 됨#배율이 공격력에 일부 영향을 줌,倍率の変化が2倍になる#倍率の一部がダメージに影響する
+102,,fill it with power,fülle es mit macht,à remplir de pouvoir,llénalo de poder,encha-o de poder,힘으로 채워라,それを力で満たす
+103,,absorb bullets while recently hurt#to fire your weapon instantly,absorbiert grüne kugeln wenn getroffen#um sofort zu feuern,absorbe les balles de dégâts subis #pour les renvoyer avec ton arme,absorbe balas nada más#recibir daño para disparar al instante,absorve balas ao ser atingido#para disparar sua arma instantaneamente,피격 직후 적탄을 흡수하여#무기를 즉시 발사함,負傷中に弾丸を吸収する#手持ちの武器を即座に発砲する
+104,,chance to fire a big shot,chance einen großen schuss abzufeuern,chance de coup plus puissant,probabilidad de disparo potente,chance de disparar um tiro potente,확률적으로 커다란 총탄을 발사함,確率で発砲が高火力になる
+105,,attack with a ring of blades on crit,bei kritischen treffern greifst du mit einen klingenring an,les dégâts critiques créent un cercle de lames,los impactos críticos#crean un anillo de espadas,causar um acerto crítico libera#um ataque com um anel de lâminas,치명타 시 칼날 고리 생성,クリティカル時、輪状の刃で攻撃する
+106,,beware that which gazes from without,fürchte was von außen starrt,méfie-toi de ce qui scrute du dehors,cuidado con lo que observa desde el afuera,cuidado com aquilo que te observa de longe,저 편에서 바라보는 존재를 조심하라,外からの視線に気をつけよう
+107,,it watches over you,es wacht über dich,il veille sur toi,supervisa tus movimientos,vigia seus movimentos,당신을 감시하고 있다,君を監視する
+108,,regain ammo when bombing,stelle beim bomben ammo wieder her,recharge les munitions en utilisant des bombes,recarga munición al usar bombas,recupera munição ao jogar bombas,폭탄 사용 시 잔탄 일부 회복,爆撃時に弾薬を回復させる
+109,,gain a ring of fast spinning razors,erhalte ein ring schnell drehender klingen,octroie un cercle de rasoirs tournants,obtén un anillo de cuchillas giratorias,concede um círculo de#lâminas giratórias rápidas,빠르게 회전하는 톱날 고리 생성,高速回転する輪状のカミソリを得る
+110,,fire many more bullets#at a slower rate,feuere viel mehr schüsse#aber langsamer,tire plus de balles#à une cadence plus lente,dispara muchas más balas con menor cadencia,dispare muito mais balas#em um ritmo mais lento,느린 속도로#많은 총탄을 발사함,連射速度が下がり#より多くの発砲が可能になる
+111,,"while firing, charge a powerful laser#it fires when you stop",lade beim feuern ein laser auf#es feuert wenn du aufhörst,charge un puissant laser en tirant#il s'active en arrêtant de tirer,"mientras disparas, carga un láser#que se activa al dejar de hacerlo","enquanto dispara, carregue um laser poderoso#que dispara quando você para de atirar",발사 중 강력한 레이저를 충전함#사격 중지 시 레이저 발사,発砲中、強力なレーザーを溜め#発砲を終えると発射sる
+112,,walls fire lasers#after you dash into them,stürze dich auf die wände#um sie laser feuern zu lassen,les murs tirent des lasers#après avoir foncé dessus,los muros disparan láseres#al impulsarte contra ellos,paredes disparam lasers#depois que acelera contra elas,벽에 돌진한 후#벽에서 레이저 발사,壁にダッシュで突っ込むと壁がレーザーを発射する
+113,,catching green bullets redirects them,fange grüne kugeln um sie umzuleiten,attrapper des balles vertes les redirige,atrapa las balas verdes y las redirige,pegue as balas verdes para redirecioná-las,초록 총탄을 받으면 다시 유도됨,緑色の弾丸をキャッチすると、弾丸が方向転換する
+114,,conjure ghostly slashes on kill,beim töten werden geisterhafte schwerthiebe beschwört,conjure des lacérations spectrales à l'élimination,invoca tajos fantasmales al matar,conjurar golpes de espada#fantasmagóricos ao matar,처치 시 귀신 들린 베기 공격,キル時にゴーストのような斬撃を放つ
+115,,"while you fire, a scythe chases enemies",beim feuern verfolgt eine sense deine feinde,"pendant le tir, une faux chasse les ennemis","al disparar, una guadaña persigue a los enemigos","enquanto dispara, uma foice#persegue os inimigos",사격 중 적을 쫓는 낫 생성,発砲中、大鎌が敵を追う
+116,,stop firing to recall embedded spikes,beim feuerstopp werden alle stacheln zurückgerufen,arrêter de tirer rappelle les piques plantées,recupera los pinchos al dejar de disparar,recupera espinhos#quando você para de atirar,사격 중지 시 적에게 부착된 가시 호출,発砲を止めると、スパイクを呼び戻す
+117,,bullets fuse to grow stronger,schüsse schmelzen zusammen,balles renforcées par fusion,las balas se fusionan para aumentar de tamaño,balas se fundem para#ficarem mais fortes,총탄이 서로 합쳐져 더욱 강해짐,弾丸が融合して強化される

@@ -1,0 +1,65 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,magnifying glass,vergrößerungsglass,loupe,lupa,lupa,돋보기,拡大鏡
+1,,firecracker,knaller,pétard,petardo,rojão,폭죽,爆竹
+2,,victory sign,siegeszeichen,signe de victoire,señal de la victoria,sinal de vitória,승전기,勝利のサイン
+3,,golden star,goldstern,étoile dorée,estrella dorada,estrela dourada,황금 별,金の星
+4,,cool sunglasses,sonnenbrillen,lunettes cool,gafas molonas,óculos de sol descolados,멋진 선글라스,お洒落なサングラス
+5,,spyglass,fernglass,longue-vue,catalejo,luneta,망원경,双眼鏡
+6,,hat,hut,chapeau,sombrero,chapéu,모자,帽子
+7,,plate,platte,assiette,placa,chapa,방탄복,プレート
+8,,13 leaf clover,13-kleeblatt,trèfle 13,trébol de 13 hojas,trevo de 13 folhas,13잎 클로버,十三葉のクローバー
+9,,mining hat,bergbauerhut,casque de mineur,casco de minería,capacete de mineração,채굴 모자,鉱夫の帽子
+10,,rocket,rakette,fusée,cohete,foguete,로켓,ロケット弾
+11,,cloak,mantel,cape,capa,manto,망토,マント
+12,,syringe,spritze,seringue,jeringuilla,seringa,주사기,注射器
+13,,electrode,elektrode,électrode,electrodo,eletrodo,전극,電極
+14,,trumpet,horn,trompette,trompeta,trompete,트럼펫,トランペット
+15,,dagger,dolch,dague,daga,punhal,단검,短剣
+16,,member card,klubkarte,carte de membre,carné de miembro,cartão de sócio,멤버 카드,メンバーのカード
+17,,pickaxe,spitzhacke,pioche,pico,picareta,곡괭이,つるはし
+18,,hammer,hammer,marteau,martillo,martelo,망치,ハンマー
+19,,glowing rune,glühende rune,rune luisante,runa brillante,runa brilhante,빛나는 룬,光るルーン
+20,,treasure chest,schatztruhe,coffre à trésor,cofre del tesoro,baú de tesouro,보물상자,宝箱
+21,,err: integer overflow,err: integer überlauf,erreur : dépassement d'entier,error: rango excedido,erro: intervalo excedido,오류: 정수 오버플로우,エラー：整数のオーバーフロー
+22,,battery,batterie,batterie,batería,bateria,배터리,バッテリー
+23,,broken mirror,gebrochener spiegel,miroir brisé,espejo roto,espelho quebrado,깨진 거울,割れた鏡
+24,,crowbar,brechstange,pied-de-biche,palanca,pé de cabra,쇠지렛대,バール
+25,,gun,gewehr,arme à feu,pistola,pistola,총,銃
+26,,calculator,taschenrechner,calculatrice,calculadora,calculadora,계산기,電卓
+27,,bulwark,schild,rempart,bastión,baluarte,방패,防波堤
+28,,plug,stecker,prise,enchufe,plugue,플러그,プラグ
+29,,braveheart,mutherz,courage,corazón osado,coração valente,용기의 심장,勇敢な心
+30,,scope,visier,viseur,mira larga,mira,조준경,範囲
+31,,crackshot,schnappschuss,bon tireur,tiro experto,tiro rápido,스냅샷,スナップショット
+32,,reflector,reflektor,réflecteur,reflector,refletor,반사경,反射板
+33,,garbage data?,abfalldata?,données inutiles ?,¿datos basura?,dados inúteis?,쓰레기 데이터?,無駄なデータ？
+34,,magic sword,mag. schwert,épée magique,espada mágica,espada mágica,마법 검,魔法の剣
+35,,magic shield,mag. schild,bouclier magique,escudo mágico,escudo mágico,마법 방패,魔法の盾
+36,,magic rod,mag. stab,bâton magique,vara mágica,vara mágica,마법 막대,魔法のロッド
+37,,magic pack,mag. tasche,pack magique,bolsa mágica,pacote mágico,마법 보따리,魔法のパック
+38,,templegame,tempelspiel,jeu du temple,templojuego,jogo do templo,신전게임,神殿ゲーム
+39,,power core,kraftkern,noyau de pouvoir,núcleo de poder,núcleo de poder,파워 코어,パワーコア
+40,,ironheart,eisenherz,cœur de fer,corazón férreo,coração de ferro,무쇠 심장,鉄の心
+41,,transfusion,transfusion,transfusion,transfusión,transfusão,수혈,輸血
+42,,credit card,kreditkarte,carte bancaire,tarjeta de crédito,cartão de crédito,신용카드,クレジットカード
+43,,bandage,verband,pansement,venda,curativo,반창고,包帯
+44,,contract,kontrakt,contrat,contrato,contrato,계약서,契約
+45,,blast powder,knallpulver,poudre explosive,pólvora,pólvora,흑색화약,発火粉
+46,,jackhammer,presslufthammer,marteau-piqueur,martillo neumático,britadeira,착암기,削岩機
+47,,flag,flagge,drapeau,bandera,bandeira,깃발,旗
+48,,kunai,kunai,kunai,kunai,kunai,수리검,くない
+49,,robot honey,roboterhönig,miel à robot,miel para bots,mel para robôs,로봇 꿀,ロボットのハニー
+50,,needle,nadel,aiguille,aguja,agulha,바늘,針
+51,,broken wand,gebrochener stab,baguette cassée,varita rota,varinha quebrada,부러진 지팡이,折れた杖
+52,,juggernaut,koloss,colosse,mastodonte,rolo compressor,저거너트,ジャガノート
+53,,little flame,kleine flamme,petite flamme,llamita,pequena chama,작은 불꽃,小さな炎
+54,,grudge,groll,rancune,rencor,rancor,원한,恨み
+55,,pillow,kissen,coussin,cojín,almofada,배게,枕
+56,,juicebox,packung saft,brique de jus,cargador,caixa de suco,주스 상자,ジュースパック
+57,,nautilus,nautilus,nautilus,nautilus,náutilo,노틸러스,オウムガイ
+58,,ace of hearts,herzass,as de cœur,as de corazones,ás de coração,하트 에이스,ハートのエース
+59,,ace of diamonds,karoass,ace de carreau,as de diamantes,ás de diamantes,다이아몬드 에이스,ダイヤのエース
+60,,ace of spades,pikass,as de pique,as de picas,ás de espadas,스페이드 에이스,スペードのエース
+61,,ace of clubs,ass der stäbe,as de trèfle,as de tréboles,ás de paus,클럽 에이스,クラブのエース
+62,,ace of coins,ass der münzen,as de denier,as de oros,ás de ouros,코인 에이스,コインのエース
+63,,ace of cups,ass der pokale,as de coupe,as de copas,ás de copas,컵 에이스,カップのエース

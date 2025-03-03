@@ -1,0 +1,86 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,start,start,jouer,jugar,iniciar jogo,시작,スタート
+1,,options,optionen,options,opciones,opções,설정,オプション
+2,,exit,ausgang,quitter,salir,sair,나가기,終了
+3,,back,zurück,retour,atrás,voltar,뒤로,戻る
+4,,video,video,vidéo,vídeo,vídeo,비디오,動画
+5,,audio,audio,audio,sonido,áudio,오디오,オーディオ
+6,,controls,steuerung,commandes,controles,controles,조작,操作
+7,,mode,bildschirm,mode,modo,modo,모드,モード
+8,,resolution,auflösung,résolution,resolución,resolução,해상도,解像度
+9,,cursor,mauszeiger,curseur,cursor,cursor,커서,カーソル
+10,,shake cam,rüttelung,vibration cam.,temblor cám.,vib. de câmera ,화면 흔들림,カメラの揺れ
+11,,fullscreen,voll,plein écran,pantalla comp.,tela cheia,전체 화면,全画面
+12,,window,fenster,fenêtre,ventana,em janela,창 화면,ウィンドウ表示
+13,,default,normal,par défaut,inicial,padrão,기본,デフォルト設定
+14,,crosshair,fadenkreuz,collimateur,retícula,mira,조준경,十字線
+15,,mild,mild,léger,suave,moderado,약함,マイルド
+16,,normal,normal,normal,normal,normal,보통,ノーマル
+17,,strong,stark,fort,intensa,intenso,강함,強い
+18,,nuclear,nuklear,nucléaire ,nuclear,nuclear,핵폭발급,核 
+19,,music volume,musik,vol. musique ,música,vol. música ,음악 크기,音量
+20,,sfx volume,sound,volume sons,efectos,vol. efeitos ,효과음 크기,SFX音量
+21,,controls,steuerung,commandes,controles,controles,조작,操作
+22,,control mode,steuermodus,mode commandes ,modo de control,modo de controle,조작 방법,操作モード
+23,,keyboard,tastatur,clavier,teclado,teclado,키보드,キーボード
+24,,controller,controller,manette,mando,controle,컨트롤러,コントローラー
+25,,resume,fortsetzen,reprendre,continuar,continuar,계속,再開
+26,,exit to menu,zum hauptmenu,retourner au menu,salir al menú,ir para o menu,메뉴로 나가기,メニューに戻る
+27,,exit game,spiel verlassen,quitter le jeu,salir del juego,sair do jogo,게임 나가기,ゲーム終了
+28,,enter the new key,neue taste eingeben,appuie sur la touche,pulsa una tecla,escolha a nova tecla,새 단축키 입력,新しいキーを入力
+29,,escape to cancel,esc zum abbrechen,échap. pour annuler,esc para cancelar,pressione esc para cancelar,ESC를 눌러 취소,Escキーでキャンセル
+30,,key already in use,taste bereits besetzt,touche déjà attribuée,tecla ya en uso,tecla já em uso,이미 사용중인 단축키입니다,使用中のキー
+31,,language,sprache,langue,idioma,idioma,언어,言語
+32,,choose one,wähle eins,choisis-en 1,elige una,selecione um,하나 선택,一つ選択
+33,,so be it,so sei es,soit,que así sea,que assim seja,그리 하리라,それでいい
+34,,thats all folks,das wars leute,c'est tout,eso es todo,"isso é tudo, pessoal",이걸로 끝,以上だ
+35,,photosensitivity,fotosensetivität,photosensibilité,fotosensibilidad,fotossensib. ,광과민성 보정,感光性
+36,,on,an,avec,sí,ligado,켜기,オン
+37,,off,aus,sans,no,desligado,끄기,オフ
+38,,3d sound,3d sound,son 3d,sonido 3d,som 3d,3D 음향,3Dサウンド
+39,,global,global,mondial,global,global,전역,グローバル
+40,,local,lokal,local,local,local,지역,ローカル
+41,,scanlines,abtastlinien,lignes de scan,líneas de exp. ,linhas de varr. ,스캔라인 효과,スキャンライン
+42,,interpolation,interpolation,interpolation,interpolación,interpolação,픽셀 보정,補間
+43,,reset controls,steuerung zurücksetzen,rétablir commandes,restablecer contr.,redefinir controles,단축키 초기화,操作リセット
+44,,aim opacity,zieltransparenz,opacité d'objectif,opacidad objetivo,opacidade da mira,조준 투명도,照準の不透明度
+45,,v-sync,v-sync,v-sync,sinc. vertical,v-sync,수직 동기화,垂直同期
+46,,the nimbus#has been broken,der ring#wurde gebrochen,le halo#s'est brisé,el aura#se ha roto,o círculo#se quebrou,광륜이#파괴되었습니다,後光#が消えた
+47,,crosshair 2,fadenkreuz 2,collimateur 2,retícula 2,mira 2,조준경2,十字線2
+48,,reset progress,fortschritt zurücksetzen,réinitialiser,reiniciar progreso,zerar o progresso,진행도 초기화,進行状況をリセット
+49,,crt,crt,crt,crt,crt,CRT 효과,CRT
+50,,ui flicker,ui-flackern,clignotement iu,parpadeo iu,inter. da iu ,UI 깜빡임,UIのちらつき
+51,,enter the new button,neuen knopf eingeben,appuyer sur la touche,pulsa un botón,escolha o novo botão,새 버튼 입력,新しいボタンを入力
+52,,start to cancel,start zum abbrechen,start pour annuler,start para cancelar,pressione start para cancelar,Start를 눌러 취소,キャンセル開始
+53,,button already in use,knopf bereits besetzt,touche déjà attribuée,botón ya en uso,botão já em uso,이미 사용중인 버튼입니다,使用中のボタン
+54,,hitbox,hitbox,hitbox,caja de colisión,hitbox,피격 판정,ヒットボックス
+55,,outlines,umrisse,contours,contornos,contornos,외곽선,アウトライン
+56,,restart,neustart,redémarrer,reiniciar,reiniciar,재시작,やり直す
+57,,shiny lasers,laser-glühen,lasers brillants,láseres brillantes,lasers com brilho,레이저 발광 효과,光るレーザー
+58,,guns on hold,feuer halten,appuyer pour tirer,disparar pulsando,tiro ao press. ,사격 대기,保留中の銃
+59,,the breach#has been opened,die bresche#wurde geöffnet,la brèche#est ouverte,se ha abierto#la fisura,a ruptura#se abriu,균열이#열렸습니다,裂け目が#開いた
+60,,laser aim,zielstrahl,visée du laser,apuntado láser,mira laser,레이저 조준,レーザー照準
+61,,empty,leer,vide,vacío,vazio,없음,空
+62,,cannot#dig here,der ring#wurde gebrochen,impossible de#creuser ici,no se puede#cavar aquí,não é possível#escavar aqui,여기는 팔 수#없습니다,ここは#掘れない
+63,,back to hub,zum hub,retour au hub,volver a la central,voltar à central,거점으로 귀환,ハブに戻る
+64,,-tier %tier%-,-rank %tier%-,-rang %tier%-,-rango %tier%-,-nível %tier%-,-%tier%단계-,-ティア %tier%-
+65,,bravo!,bravo!,bravo !,¡bravo!,bravo!,멋지다!,ブラボー!
+66,,excellent!,hervorragend!,excellent !,¡excelente!,excelente!,훌륭해!,素晴らしい！
+67,,perfect!,perfekt!,parfait !,¡perfecto!,perfeito!,완벽해!,完璧！
+68,,touchscreen,touchscreen,écran tactile,pantalla táctil,touchscreen,터치스크린,タッチスクリーン
+69,,strafing,strafing,dépl. latéral,desp. lateral,mov. lateral,이동 사격,機銃掃射
+70,,vibration,vibration,vibration,vibración,vibração,진동,振動
+71,,button style,knopfstil,style de touche,estilo de botones,estilo de botão,버튼 디자인,ボタンのスタイル
+72,,auto,auto,auto,auto,auto,자동,自動
+73,,playstation,playstation,playstation,playstation,playstation,PlayStation,playstation
+74,,xbox,xbox,xbox,xbox,xbox,Xbox,xbox
+75,,switch pro,switch pro,switch pro,switch pro,switch pro,Switch Pro,switch pro
+76,,generic,jeglich,générique,genérico,genérico,일반,一般
+77,,+ to cancel,+ zum abbrechen,+ pour annuler,+ para cancelar,+ para cancelar,+를 눌러 취소,+ でキャンセル
+78,,aim assist,zielassistänz,aide à la visée,puntería asist.,assist. de mira,조준 보정,エイムアシスト
+79,,assist range,wirkung,portée d'aide,rango de asist.,alcance da assist.,조준 보정 거리,アシスト範囲
+80,,wallpaper,hintergrund,fond d'écran,fondo de pant.,papel de parede,배경화면,壁紙
+81,,low,schwach,1,1,1,낮음,1
+82,,medium,mittel,2,2,2,보통,2
+83,,high,stark,3,3,3,높음,3
+84,,extreme,extrem,4,4,4,극한,4

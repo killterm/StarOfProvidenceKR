@@ -1,0 +1,25 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,report,report,rapport,informe,relatório,기록,報告
+1,,practice,übung,entraîn. ,práctica,treino,연습,練習
+2,,trials,prüfungen,épreuves,pruebas,provações,시련,試練
+3,,extras,extras,bonus,extras,extras,보너스,ボーナス
+10,,took & hits,nahm & treffer,& coups subis,& impactos recibidos,atingido & vezes,피격& 횟수,テイク&ヒット
+11,,& rooms,& räume,& salles,& salas,& salas,& 방,&部屋
+12,,& secret rooms,& geheimräume,& salles secrètes,& salas secretas,& salas secretas,& 비밀 방,&秘密の部屋
+13,,empty,leer,vide,vacío,vazio,없음,空
+14,,hold left to#delete a report,zum löschen#links halten,maintenir gauche :#supprimer rapport,mantén izquierda:#borrar informe,mantenha à esquerda para#excluir um relatório,왼쪽을 길게 눌러#기록 삭제,左を長押しして#報告を削除
+15,,hold right to#save report,zum speichern#rechts halten,maintenir droite :#sauvegarder rapport,mantén derecha:#guardar informe,mantenha à direita para#salvar o relatório,오른쪽을 길게 눌러#기록 저장,右を長押しして#報告のセーブ
+16,,hold right to#overwrite report,zum überschreiben#rechts halten,maintenir droite :#remplacer rapport,mantén derecha:#sobrescribir informe,mantenha à direita para#substituir o relatório,오른쪽을 길게 눌러#기록 덮어쓰기,右を長押しして#報告を上書き
+17,,reflect on your past,denke über #deine vergangenheit nach,réfléchis à ton passé,reflexiona sobre#tu pasado,reflita sobre seu passado,과거를 돌아보라,過去を振り返る
+18,,begin,start,démarrer,iniciar,iniciar,시작,開始
+19,,recall past battles,wecke alte kampferinnerungen,se souvenir de combats,rememora batallas,relembrar batalhas passadas,과거의 전투를 돌아보라,過去の戦闘を振り返る
+20,,tier,rang,rang,rango,nível,단계,ティア
+21,,default,präsent,par défaut,inicial,padrão,기본,初期設定
+22,,damaged,verletzt,abîmée,dañada,com danos,피해 입음,破壊されている
+23,,original,original,originale,original,original,원본,オリジナル
+24,,trial i,prüfung i,épreuve i,prueba i,provação i,시련 I,試練I
+25,,trial ii,prüfung ii,épreuve ii,prueba ii,provação ii,시련 II,試練II
+26,,trial iii,prüfung iii,épreuve iii,prueba iii,provação iii,시련 III,試練III
+27,,trial iv,prüfung iv,épreuve iv,prueba iv,provação iv,시련 IV,試練IV
+28,,trial v,prüfung v,épreuve v,prueba v,provação v,시련 V,試練V
+29,,looking for something..?,suchst du nach etwas..?,que cherches-tu... ?,¿buscas algo...?,procurando alguma coisa...?,무언가를 찾는가?,何かお探しかい…？

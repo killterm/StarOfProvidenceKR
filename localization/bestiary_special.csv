@@ -1,0 +1,18 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,no contact damage,kein kontaktschaden,dégâts sans contact,no inflige daño por contacto,não causa dano de contato,접촉 피해 없음,接触ダメージなし
+1,,capable of teleportation,kann teleportieren,capable de se téléporter,capacidad de teletransporte,é capaz de se teletransportar,순간이동 가능,テレポート可能
+2,,can inflict double damage,kann doppelten schaden zufügen,peut infliger le double de dégâts,puede infligir daño doble,pode causar dano duplo,2배 피해를 줄 수 있음,二倍のダメージを付与
+3,,retaliates on death,greift zurück am tod,riposte à sa mort,se venga al morir,inflige retaliação ao morrer,사망 시 반격탄 발사,死ぬと報復する
+4,,spawns other enemies on death,hinterlässt mehr feinde beim tod,génère d'autres ennemis à sa mort,genera a otros enemigos al morir,gera outros inimigos ao morrer,사망 시 다른 적 소환,死ぬと他の敵をスポーンする
+5,,can spawn other enemies,kann mehr feinde erschaffen,peut générer d'autres ennemis,puede generar a otros enemigos,pode gerar outros inimigos,다른 적 소환 가능,他の敵をスポーンする
+6,,can inflict lightning damage,kann blitzschaden verursachen,peut infliger des dégâts de foudre,puede infligir daño doble,pode causar dano de raio,번개 피해를 줄 수 있음,雷撃ダメージを付与
+7,,can inflict a slowing freeze,kann durch frost verlangsamen,peut infliger un gel ralentissant,puede aplicar una congelación ralentizadora,pode causar um congelamento lento,얼리고 느려지는 공격을 함,動きを鈍らせる凍結を付与する
+8,,"uses fire attacks, which fizzle out in water",benutzt durch wasser löschbare feuerangriffe,utilise des attaques de feu qui s'éteignent dans l'eau,usa ataques de fuego que se apagan con agua,"usa ataques de fogo, que desaparecem na água",물에 닿으면 꺼지는 화염 공격을 함,炎の攻撃を使用する。水を浴びると消える。 
+9,,utilizes an area of effect,besitzt ein wirkungsbereich,utilise un effet avec dégâts de zone,usa un área de efecto,utiliza uma área de efeito,범위 공격을 활용,効果が及ぶ範囲を使用する
+10,,uses attacks that glance off of walls,benutzt von wänden abprallende angriffe,utilise des attaques qui ricochent sur les murs,usa ataques que rebotan en las paredes,usa ataques que ricocheteiam nas paredes,벽에 반사되는 공격을 함,壁を跳ね返る攻撃を使用する
+11,,uses attacks that may ignore cover,benutzt angriffe die deckung ignorieren,utilise des attaques qui peuvent ignorer les abris,usa ataques capaces de ignorar las coberturas,usa ataques que podem ignorar a cobertura,지형을 무시하는 공격을 함,遮蔽物を無視する攻撃を使用する
+12,,uses attacks that can be destroyed in flight,angriffe können in der lüft zerstört werden,utilise des attaques destructibles en vol,usa ataques destructibles,dispara projéteis destrutíveis antes de atingir o alvo ,상쇄할 수 있는 공격을 함,空中で破壊可能な攻撃を使用する
+13,,causes explosions,verursacht explosionen,cause des explosions,provoca explosiones,causa explosões,폭발을 일으킴,爆発を誘発する
+14,,can become invulnerable,kann unverwundbar werden,peut devenir invulnérable,puede volverse invulnerable,pode se tornar invulnerável,가끔 피해를 입지 않음,無敵になる
+15,,it's a mystery,es ist ein geheimnis,c'est un mystère,es un misterio,é um mistério,수수께끼다.,それは謎だ。
+16,,fire...,feuer...,le feu...,fuego...,fogo...,불...,炎だ…

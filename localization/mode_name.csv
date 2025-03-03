@@ -1,0 +1,38 @@
+ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
+0,,player,spieler,joueur,jugador,jogador,플레이어,プレイヤー
+1,,lethality,tödlichkeit,létalité,letalidad,letalidade,체력 조정,致死率
+2,,exit,aus,quitter,salir,sair,나가기,戻る
+12,,null#normal mode,null#normaler modus,null#mode normal,null#modo normal,null#modo normal,널#노멀 모드,ゼロ#ノーマルモード
+13,,d-13#hard mode,d-13#schwerer modus,d-13#mode difficile,d-13#modo difícil,d-13#modo difícil,D-13#하드 모드,D-13#ハードモード
+14,,overlord#sword mode,overlord#schwertmodus,chef suprême#mode épée,señor supremo#modo espada,senhor supremo#modo espada,절대군주#검 모드,オーバーロード#ソードモード
+15,,???#chaos mode,???#chaosmodus,???#mode chaos,???#modo caos,???#modo caos,???#혼돈 모드,???#カオスモード
+16,,null,null,null,null,null,널,ゼロ
+17,,d-13,d-13,d-13,d-13,d-13,D-13,D-13
+18,,overlord,overlord,chef suprême,señor supremo,senhor supremo,오버로드,オーバーロード
+19,,???,???,???,???,???,???,???
+20,,a. blaster,a.blaster,a. blaster,fulminadora,a. blaster,아레나 블래스터,ブラスター
+21,,"arena blaster#no bombs, active items","arena blaster#keine bomben, aktivnutzung","arena blaster#sans bombes, objets actifs","fulminadora#sin bombas, objetos activos","arena blaster#sem bombas, só itens ativos","아레나 블래스터#폭탄 없음, 사용 아이템 등장",アリーナブラスター#爆弾とアクティブアイテムなし
+22,,skully#modular weapons,skully#modulare waffen,skully#armes modulaires,skully#armas modulares,skully#armas modulares,스컬리#모듈식 무기,スカリー#モジュール武器
+23,,skully,skully,skully,skully,skully,스컬리,スカル
+24,,"armsmaster#two weapon slots, no bombs","waffenmeister#zwei waffenslots, keine bomben","maître d'armes#deux armes, sans bombes","maestro armero#dos armas, sin bombas","mestre das armas#dois espaços para armas, sem bombas","암마스터#폭탄 없음, 두 개의 무기",ウェポンマスター#武器スロット2つ、爆弾なし
+25,,armsmaster,waffenmeist.,maître d'armes,maestro armero,mestre das armas,암마스터,ウェポンマスター
+30,,"mild#100% damage, 10 health","mild#100% schaden, 10 hp","léger#100 % dégâts, 10 pv","apacible#100% de daño, 10 ps","moderado#100% de dano, 10 de vida","순함#100% 공격력, 10 최대 HP",マイルド#100%ダメージ、HP10
+31,,"intense#125% damage, 50% health","intensiv#125% schaden, 50% hp","intense#125 % dégâts, 50 % pv","intenso#125% de daño, 50% de ps","intenso#125% de dano, 50% de vida","격렬함#125% 공격력, 50% 최대 HP",強烈#125%のダメージ、HP50%
+32,,"sudden death#200% damage, 1 hp","plötzlicher tod#200% schaden, 1 hp","mort subite#200 % dégâts, 1pv","muerte súbita#200% de daño, 1 ps","morte súbita#200% de dano, 1 de pv","서든데스#200% 공격력, 1 최대 HP",突然死#200%ダメージ、1HP
+33,,mild,mild,léger,apacible,moderado,순함,マイルド
+34,,intense,intensiv,intense,intenso,intenso,격렬함,強烈
+35,,sudden death,plötz. tod,mort subite,muerte súbita,morte súbita,서든데스,突然死
+48,,seed,seed,seed,semilla,seed,시드,シード
+49,,random,zufalls,aléatoire,al azar,aleatória,랜덤,ランダム
+50,,random seed,zufälliger seed,seed aléatoire,semilla al azar,seed aleatória,랜덤 시드,ランダムシード
+51,,custom seed#press to set,eigener seed#drücke zum bestimmen,seed perso.#appuyer pour définir,semilla pers.#pulsa para añadir,seed personalizada#pressione para definir,시드 설정#버튼을 눌러 설정,カスタムシード#押して設定
+64,,normal mode#default difficulty,normalmodus#standardschwierigkeit,mode normal#difficulté par défaut,modo normal#dificultad inicial,modo normal#dificuldade padrão,노멀 모드#기본 난이도,ノーマルモード#標準難易度
+65,,hard mode#expert difficulty,hartmodus#expertenschwierigkeit,mode difficile#difficulté pour experts,modo difícil#dificultad para expertos,modo difícil#dificuldade para experientes,하드 모드#전문가 난이도,ハードモード#上級者向け難易度
+66,,normal,normal,normal,normal,normal,노멀,ノーマル
+67,,hard,hart,difficile,difícil,difícil,하드,ハード
+68,,difficulty,schwierigkeit,difficulté,dificultad,dificuldade,난이도,難易度
+69,,loops,schleifen,boucles,vueltas,loops,루프,ループ
+70,,enabled,an,oui,sí,ativado,활성,オン
+71,,disabled,aus,non,no,desativado,비활성,オフ
+72,,null#twelfth visitor,null#zwölfter besucher,null#douzième visiteur,null#duodécimo visitante,null#décimo segundo visitante,널#12번째 방문자,ゼロ#12番目の訪問者
+73,,d-13#thirteenth visitor,d-13#dreizehnter besucher,d-13#treizième visiteur,d-13#decimotercer visitante,d-13#décimo terceiro visitante,D-13#13번째 방문자,D-13#13番目の訪問者
