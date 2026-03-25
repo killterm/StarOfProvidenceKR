@@ -1,12 +1,12 @@
 ID,Comments,EN,DE,FR,ES,PTBR,ZHS,JA
-0,,erases and briefly prevents enemy attacks,löscht und verhindert fiendliche angriffe,efface et évite brièvement les attaques ennemies,destruye y evita brevemente los ataques enemigos,elimina e evita brevemente ataques inimigos,消除受到的攻击并使敌人短时间内无法攻击,致命的な攻撃を無効化して防ぐ
-1,,fires a gigalaser,feuert ein tödliches strahl,tire un gigalaser,dispara un gigaláser,dispara um gigalaser,发射一道千兆激光,高威力のレーザー光線を発射する。
-2,,damages and freezes all enemies,schadet und friert feinde ein,cause des dégâts et gèle tous les ennemis,daña y congela a todos los enemigos,causa dano e congela todos os inimigos,伤害并冻住所有敌人,敵にダメージを与え、凍結させる。
-3,,lasts 4x as long,hält 4 mal länger an,dure 4x plus longtemps,dura 4 veces más,tem duração 4 vezes maior,持续时间延长3倍,持続時間4倍
-4,,damages all enemies,schadet alle feinde,dégâts sur tous les ennemis,daña a todos los enemigos,causa dano a todos os inimigos,对所有敌人造成伤害,全ての敵にダメージを与える
-5,,releases a burst of swarmers,schickt ein pack schwärmer los,libère un essaim de bourdrones,expulsa una ráfaga de zánganos,lança uma enxurrada de enxamers,释放一团暗蜂,スワーマーの群れを放出する
-6,,uncovers new rooms. used last otherwise,gräbt neue räume aus. sonst immer zuletzt benutzt,révèle des salles. à utiliser en dernier recours,"revela salas nuevas o, en combate, se usa como último recurso","revela novas salas. caso contrário, sempre usado por último",发现新房间，否则最后使用,新しい部屋を掘り起こす。それ以外では最後に使用
-7,,converts bullets to money,wandelt geschosse in geld um,convertit les balles en argent,convierte las balas en dinero,converte balas em dinheiro,将子弹转化为金钱,弾丸をお金に変える
-8,,reflects bullets,reflektiert geschosse,renvoie les balles,refleja las balas,reflete balas,反弹子弹,弾丸を反射する
-9,,always used first in combat. +5% damage and speed while held,immer zuerst benutzt im kampf. +5% schaden und geschwindigkeit wenn getragen,à utiliser en premier en combat. dégâts et vitesse +5 % (portée),se usa primero en combate. equipada: +5% de daño y velocidad,sempre usado primeiro em combate. +5% de dano e velocidade enquanto entiver com ela,总是在战斗中优先使用。持有时伤害和速度+5%,常に戦闘の最初に使用される。所有時、ダメージとスピードが5%上昇
-10,,destroys all blocks,zerstört alle blöcke,détruit tous les blocs,destruye todos los bloques,destrói todos os blocos,摧毁所有砖块,全てのブロックを破壊する
+0,,erases and briefly prevents enemy attacks,löscht und verhindert fiendliche angriffe,efface et évite brièvement les attaques ennemies,destruye y evita brevemente los ataques enemigos,elimina e evita brevemente ataques inimigos,적의 공격을 제거하고 잠시 동안 막음,致命的な攻撃を無効化して防ぐ
+1,,fires a gigalaser,feuert ein tödliches strahl,tire un gigalaser,dispara un gigaláser,dispara um gigalaser,대왕 레이저 발사,高威力のレーザー光線を発射する。
+2,,damages and freezes all enemies,schadet und friert feinde ein,cause des dégâts et gèle tous les ennemis,daña y congela a todos los enemigos,causa dano e congela todos os inimigos,모든 적에게 피해와 빙결,敵にダメージを与え、凍結させる。
+3,,lasts 4x as long,hält 4 mal länger an,dure 4x plus longtemps,dura 4 veces más,tem duração 4 vezes maior,4배 더 오래 지속됨,持続時間4倍
+4,,damages all enemies,schadet alle feinde,dégâts sur tous les ennemis,daña a todos los enemigos,causa dano a todos os inimigos,모든 적에게 피해,全ての敵にダメージを与える
+5,,releases a burst of swarmers,schickt ein pack schwärmer los,libère un essaim de bourdrones,expulsa una ráfaga de zánganos,lança uma enxurrada de enxamers,스워머 무리를 소환,スワーマーの群れを放出する
+6,,uncovers new rooms. used last otherwise,gräbt neue räume aus. sonst immer zuletzt benutzt,révèle des salles. à utiliser en dernier recours,"revela salas nuevas o, en combate, se usa como último recurso","revela novas salas. caso contrário, sempre usado por último",새로운 방을 발견함. 그렇지 않을 시 가장 마지막에 사용됨,新しい部屋を掘り起こす。それ以外では最後に使用
+7,,converts bullets to money,wandelt geschosse in geld um,convertit les balles en argent,convierte las balas en dinero,converte balas em dinheiro,적탄을 돈으로 변환,弾丸をお金に変える
+8,,reflects bullets,reflektiert geschosse,renvoie les balles,refleja las balas,reflete balas,적탄을 반사,弾丸を反射する
+9,,always used first in combat. +5% damage and speed while held,immer zuerst benutzt im kampf. +5% schaden und geschwindigkeit wenn getragen,à utiliser en premier en combat. dégâts et vitesse +5 % (portée),se usa primero en combate. equipada: +5% de daño y velocidad,sempre usado primeiro em combate. +5% de dano e velocidade enquanto entiver com ela,전투 중 항상 먼저 사용됨. 보유 중 공격력 및 속도 +5%,常に戦闘の最初に使用される。所有時、ダメージとスピードが5%上昇
+10,,destroys all blocks,zerstört alle blöcke,détruit tous les blocs,destruye todos los bloques,destrói todos os blocos,모든 블록을 파괴함,全てのブロックを破壊する
